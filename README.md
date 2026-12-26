@@ -25,8 +25,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/krithikcodes1/leetcode/tree/master/0035-search-insert-position) |
+| [0120-triangle](https://github.com/krithikcodes1/leetcode/tree/master/0120-triangle) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/krithikcodes1/leetcode/tree/master/0035-search-insert-position) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0120-triangle](https://github.com/krithikcodes1/leetcode/tree/master/0120-triangle) |
 <!---LeetCode Topics End-->

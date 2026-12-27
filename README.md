@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/krithikcodes1/leetcode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/krithikcodes1/leetcode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/krithikcodes1/leetcode/tree/master/0067-add-binary) |
 | [3894-traffic-signal-color](https://github.com/krithikcodes1/leetcode/tree/master/3894-traffic-signal-color) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/krithikcodes1/leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/krithikcodes1/leetcode/tree/master/0067-add-binary) |
 | [3894-traffic-signal-color](https://github.com/krithikcodes1/leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0120-triangle](https://github.com/krithikcodes1/leetcode/tree/master/0120-triangle) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/krithikcodes1/leetcode/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->

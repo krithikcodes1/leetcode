@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/krithikcodes1/leetcode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/krithikcodes1/leetcode/tree/master/0067-add-binary) |
+| [3894-traffic-signal-color](https://github.com/krithikcodes1/leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -17,10 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/krithikcodes1/leetcode/tree/master/0067-add-binary) |
+| [3894-traffic-signal-color](https://github.com/krithikcodes1/leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/krithikcodes1/leetcode/tree/master/0067-add-binary) |
+| [3894-traffic-signal-color](https://github.com/krithikcodes1/leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |

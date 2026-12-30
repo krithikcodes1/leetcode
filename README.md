@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/krithikcodes1/leetcode/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/krithikcodes1/leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/krithikcodes1/leetcode/tree/master/0066-plus-one) |
 | [0120-triangle](https://github.com/krithikcodes1/leetcode/tree/master/0120-triangle) |
@@ -45,4 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/krithikcodes1/leetcode/tree/master/0013-roman-to-integer) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/krithikcodes1/leetcode/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/krithikcodes1/leetcode/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
